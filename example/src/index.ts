@@ -12,7 +12,7 @@ import { createTracingHandler } from "./utils/tracing.js";
 async function main() {
   try {
     // Parse command line arguments
-    const filePath = process.argv[2] || "./data/sample.txt";
+    const filePath = process.argv[2] || "./data/api-v2-migration-guide.md";
     const query =
       process.argv[3] || "What are all the breaking changes in the v2 API migration?";
 

@@ -13,7 +13,7 @@ if (!ANTHROPIC_API_KEY) {
 }
 
 async function main() {
-  const filePath = process.argv[2] || "./api-v2-migration-guide.md";
+  const filePath = process.argv[2] || "./data/api-v2-migration-guide.md";
   const query = process.argv[3] || "What are all the breaking changes in the v2 API migration?";
 
   const document = readFileSync(filePath, "utf-8");
